@@ -18,6 +18,12 @@ $\int{dx(x*y)}=x*y$
 Hvis man har en fnuktion som består af endten en spole, eller en kondensatore. Er det et 1.ordens differenatialligning. 
 Men hvis der er begge, et såkaldt RCL kredsløb, så er det en 2.ordens differentialligning. 
 
+En differential ligning er kun ulinær, altså det er næsten altid linære, hvis man ser således stå:
+$y^2$`
+$\sin(y)$`
+$e^y$`
+$\left(\frac{dy}{dx}\right)^2$`
+$y\frac{dy}{dx}$`
 ### Første ordens differentialligning 
 ![[Pasted image 20261116083437.png|430]]
 Eksempel på et første ordens kredsløb 
