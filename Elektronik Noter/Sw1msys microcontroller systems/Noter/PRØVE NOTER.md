@@ -99,9 +99,9 @@ BIT 7 og bit 6 på PORTB toggles, fordi EOR toggler
 #### Question 9
 Hvor mange CPU clock-cycles tager det at afvikle denne kode: 
 
-LDI R17, 100
-Igen2:  LDI R16,50
-IGEN1: DEC R16
+LDI R17, 100 // 1 operation
+Igen2:  LDI R16,50 // 1 op
+IGEN1: DEC R16 // 1 op
 brne Igen 1
 NOP
 DEC R17
@@ -112,4 +112,4 @@ BRNE IGEN 2
 1024
 500
 
-Der står hvertfald $(50)*
+Der står hvertfald $1+(1+(1+2)*50-1+1+1+2)*100-1=15400$
