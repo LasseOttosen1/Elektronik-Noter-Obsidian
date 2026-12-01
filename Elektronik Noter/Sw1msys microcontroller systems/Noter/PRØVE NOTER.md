@@ -77,3 +77,10 @@ til LDI skal registeret være mellem 16, og 31. Så R5 er for lille,
 
 #### Question 7
 
+LED 4 skal lyse, uden at de andre led ændre sig
+PORTB = PINB | (1<<4);
+PORTB = PINB | (~(1<<4));
+PORTB = PINB &(~(1<<4));
+PORTB = PINB & (1<<4);
+
+Svaret må være 1, da vi skal sætte bit 4 high, og vi skal or med PINB, for ikke at ændre de andre bits. 
