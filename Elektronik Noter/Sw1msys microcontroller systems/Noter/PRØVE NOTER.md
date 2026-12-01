@@ -121,3 +121,18 @@ Jeg ville nok lave koden i microchip studio og så køre den timer ting der fort
 $\frac {(256-117)*64}{16000000hz}=556 µs$
 
 #### Question 18
+
+BAUD RATE 19200
+8 data bit
+None paritet
+1 stopbit
+
+Hvor mange 9 bit tegn kan der maksimalt overføres på 1 sekund ved den givne konfiguration?
+
+1920
+19200
+2133,3
+2400
+
+Man skal indse at der er både et startbit og et slutbit, så altså der er 10 bit pr sekund. så man skal bare tage og 
+$\frac {}
