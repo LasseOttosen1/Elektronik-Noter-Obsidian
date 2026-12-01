@@ -48,13 +48,18 @@ Så svar 2 må være korrekt
 
 #### Question 5
 
-CLR R25
-CLR R26
-INC R26 +1
-PUSH R25 sendt til stack
-INC R25 +1
-ADD R25,R26 2
-PUSH R25 2
-ADD R25,R26
+CLR R25 //Clear 
+CLR R26 //Clear
+INC R26  //+1 til R26
+PUSH R25 // Send R
+INC R25 
+ADD R25,R26 
+PUSH R25 
+ADD R25,R26 
 POP R26
 POP R25
+
+1
+2
+0
+3 
