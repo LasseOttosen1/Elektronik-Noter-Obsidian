@@ -73,4 +73,7 @@ IN R5, PINB
 PUSH R5
 DEC R5
 
-til LDI skal registeret være større end 2
+til LDI skal registeret være mellem 16, og 31. Så R5 er for lille, 
+
+#### Question 7
+
