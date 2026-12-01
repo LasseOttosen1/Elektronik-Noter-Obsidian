@@ -113,3 +113,8 @@ BRNE IGEN 2
 500
 
 Der står hvertfald $1+(1+(1+2)*50-1+1+1+2)*100-1=15400$
+
+#### Question 11
+
+![[Pasted image 20261201094051.png|473]]
+Jeg ville nok lave koden i microchip studio og så køre den timer ting der fortæller hvor hurtigt det går.
