@@ -20,4 +20,22 @@ En variabels type konverteres midlertidigt til en type angivet af programmøren.
 LDI R22, 0b00001111
 IN R21, PINB 
 INC R22
-AND 
+AND R21,R22
+OUT PORTC,R21
+
+PORTC = PINB && (0b00001111+1); 
+PORTC = PINB & (0b00001111+1); X
+
+PORTC = (PINB+1) | (0b00001111);
+PORTC = (PINB+1) && (0b00001111);
+
+Vi læser koden således:
+Load r22 med 0b00001111
+lLoad R21, ind i PINB
++1 til R22
+AND R21,R22 (det er kun i & fordi det er et bitvist sammenligning, og ikke noget and i start af en funktion)
+smid R21, på port C
+
+#### Question 4
+
+
