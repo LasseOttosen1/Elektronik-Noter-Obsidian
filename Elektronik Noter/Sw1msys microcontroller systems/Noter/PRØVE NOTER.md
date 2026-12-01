@@ -118,3 +118,6 @@ Der står hvertfald $1+(1+(1+2)*50-1+1+1+2)*100-1=15400$
 
 ![[Pasted image 20261201094051.png|473]]
 Jeg ville nok lave koden i microchip studio og så køre den timer ting der fortæller hvor hurtigt det går.
+$\frac {(256-117)*64}{16000000hz}=556 µs$
+
+#### Question 18
