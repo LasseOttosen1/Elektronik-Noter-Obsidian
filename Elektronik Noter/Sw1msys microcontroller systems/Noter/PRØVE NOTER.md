@@ -51,15 +51,26 @@ Så svar 2 må være korrekt
 CLR R25 //Clear 
 CLR R26 //Clear
 INC R26  //+1 til R26
-PUSH R25 // Send R
-INC R25 
-ADD R25,R26 
-PUSH R25 
-ADD R25,R26 
-POP R26
-POP R25
+PUSH R25 // Send R25 til stacken
+INC R25  // +1 til R25
+ADD R25,R26 // 1+1 = R25=2
+PUSH R25 // Send 2 til stacken
+ADD R25,R26  // 2+1 = R25 = 3
+POP R26 //pop 2 til R26, fjernes fra stacken
+POP R25 // nu ligger der kun et 0 i stacken, så den bliver poppet til R25
 
 1
 2
-0
+0X
 3 
+
+#### Question 6
+Hvilket af følgende koder er skrevet frokert grundet syntax:
+(husk man kan skrive koden i microchip studio)
+
+LDI R25,21 X
+IN R5, PINB 
+PUSH R5
+DEC R5
+
+til LDI skal registeret være større end 2
