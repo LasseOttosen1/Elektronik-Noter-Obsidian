@@ -37,5 +37,24 @@ AND R21,R22 (det er kun i & fordi det er et bitvist sammenligning, og ikke noget
 smid R21, på port C
 
 #### Question 4
+![[Pasted image 20261201085342.png]]
+Her skal koden læse således:
+IN R24,PORTB
+DEC R24
+DEC R24
+COM R24
+OUT PORTC, R24
+Så svar 2 må være korrekt
 
+#### Question 5
 
+CLR R25
+CLR R26
+INC R26 +1
+PUSH R25 sendt til stack
+INC R25 +1
+ADD R25,R26 2
+PUSH R25 2
+ADD R25,R26
+POP R26
+POP R25
