@@ -84,3 +84,14 @@ PORTB = PINB &(~(1<<4));
 PORTB = PINB & (1<<4);
 
 Svaret må være 1, da vi skal sætte bit 4 high, og vi skal or med PINB, for ikke at ændre de andre bits. 
+
+#### Question 8 
+
+HVad sker der med følgende kode: 
+
+IN R20, PINB
+LDI R21, 0b11000000;
+EOR R20,R21
+OUT PORTB, R20
+
+BIT 7 og bit 6 op
