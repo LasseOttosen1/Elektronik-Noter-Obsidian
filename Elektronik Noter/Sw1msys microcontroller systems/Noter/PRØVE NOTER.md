@@ -94,4 +94,22 @@ LDI R21, 0b11000000;
 EOR R20,R21
 OUT PORTB, R20
 
-BIT 7 og bit 6 op
+BIT 7 og bit 6 på PORTB toggles, fordi EOR toggler 
+
+#### Question 9
+Hvor mange CPU clock-cycles tager det at afvikle denne kode: 
+
+LDI R17, 100
+Igen2:  LDI R16,50
+IGEN1: DEC R16
+brne Igen 1
+NOP
+DEC R17
+BRNE IGEN 2
+
+15300
+15400
+1024
+500
+
+Der står hvertfald $(50)*
