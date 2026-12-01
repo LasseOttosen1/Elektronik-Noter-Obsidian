@@ -129,10 +129,10 @@ None paritet
 
 Hvor mange 9 bit tegn kan der maksimalt overføres på 1 sekund ved den givne konfiguration?
 
-1920
+1920 X
 19200
 2133,3
 2400
 
 Man skal indse at der er både et startbit og et slutbit, så altså der er 10 bit pr sekund. så man skal bare tage og 
-$\frac {}
+$\frac {19200}{10}=1920$
