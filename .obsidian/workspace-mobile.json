@@ -20,8 +20,21 @@
               "icon": "lucide-file",
               "title": "Prøve noter"
             }
+          },
+          {
+            "id": "787cba0ecb70ff90",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw",
+              "state": {
+                "file": "Excalidraw/Drawing 2026-12-08 02.13.28.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2026-12-08 02.13.28.excalidraw"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -117,7 +130,7 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "Elektronik Noter/Sw1msys microcontroller systems/Prøve noter.md",
+            "file": "Excalidraw/Drawing 2026-12-08 02.13.28.excalidraw.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -136,7 +149,7 @@
         "state": {
           "type": "outgoing-link",
           "state": {
-            "file": "Elektronik Noter/Sw1msys microcontroller systems/Prøve noter.md",
+            "file": "Excalidraw/Drawing 2026-12-08 02.13.28.excalidraw.md",
             "linksCollapsed": false,
             "unlinkedCollapsed": true
           },
@@ -150,7 +163,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Elektronik Noter/Sw1msys microcontroller systems/Prøve noter.md",
+            "file": "Excalidraw/Drawing 2026-12-08 02.13.28.excalidraw.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -185,9 +198,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8939eb898659dfe2",
+  "active": "787cba0ecb70ff90",
   "lastOpenFiles": [
-    "Excalidraw/Elmek Øvelse 1.md",
-    "Elektronik Noter/Sw1msys microcontroller systems/Prøve noter.md"
+    "Elektronik Noter/Sw1msys microcontroller systems/Prøve noter.md",
+    "Excalidraw/Drawing 2026-12-08 02.13.28.excalidraw.md",
+    "Excalidraw/Elmek Øvelse 1.md"
   ]
 }
