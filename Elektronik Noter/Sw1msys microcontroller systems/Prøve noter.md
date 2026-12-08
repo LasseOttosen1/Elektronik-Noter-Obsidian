@@ -1,0 +1,2 @@
+Gg 
+Skrevet fra mobil
