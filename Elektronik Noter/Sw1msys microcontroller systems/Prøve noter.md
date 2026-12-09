@@ -44,4 +44,8 @@ bruge regneark
 
 ![[Pasted image 20261209165213.png]]
 
-![[Pasted image 20261209165424.png]]
+![[Pasted image 20261209165436.png|370]]
+
+![[Pasted image 20261209170251.png|600]]
+det her var det rigtige svar: 
+![[Pasted image 20261209170702.png]]![[Pasted image 20261209170711.png]]
