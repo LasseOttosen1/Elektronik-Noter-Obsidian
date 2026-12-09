@@ -116,7 +116,7 @@ BRNE IGEN 2
 500
 
 Der står hvertfald $1+(1+(1+2)*50-1+1+1+2)*100-1=15400$
-
+kan laves i assembly
 #### Question 11
 
 ![[Pasted image 20261201094051.png|473]]
