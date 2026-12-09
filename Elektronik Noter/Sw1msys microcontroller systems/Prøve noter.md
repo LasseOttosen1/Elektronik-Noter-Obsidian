@@ -35,3 +35,13 @@ bruge regneark
 ![[Pasted image 20261209160348.png]]
 
 ![[Pasted image 20261209163754.png]]
+
+![[Pasted image 20261209164523.png]]
+
+![[Pasted image 20261209164511.png]]
+
+![[Pasted image 20261209165222.png]]
+
+![[Pasted image 20261209165213.png]]
+
+![[Pasted image 20261209165424.png]]
