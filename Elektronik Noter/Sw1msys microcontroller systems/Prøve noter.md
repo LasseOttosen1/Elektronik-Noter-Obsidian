@@ -16,3 +16,9 @@ jada jada flere noter herfra haha smartass
 ![[Pasted image 20261209145218.png]]
 
 ![[Pasted image 20261209145337.png]]
+
+![[Pasted image 20261209145439.png]]
+
+![[Pasted image 20261209150336.png]]
+
+![[Pasted image 20261209150343.png]]
