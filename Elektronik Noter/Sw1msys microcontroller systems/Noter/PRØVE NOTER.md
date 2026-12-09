@@ -29,6 +29,9 @@ PORTC = PINB & (0b00001111+1); X
 PORTC = (PINB+1) | (0b00001111);
 PORTC = (PINB+1) && (0b00001111);
 
+Forskellen mellem && og & er at med en "&" i C, laver man bitvist sammenligning, altså man kigger på bit efter bit, som er det vi gør her med AND assembly kommandoen. 
+&& i "C" er til logiske, og kigger kun på om værdien er sand "ikke nul" eller falsk "nul"
+
 Vi læser koden således:
 Load r22 med 0b00001111
 lLoad R21, ind i PINB
