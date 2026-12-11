@@ -23,3 +23,11 @@ jeg indsætter i regnearket:
 cirka 10%
 clear at bottom betyder at den sættes til low når den bliver 0. Det vil atlså sige at den kun er high mellem 230 Og 255, altså cirka 10% af tiden.
 
+![[Pasted image 20261211132836.png|487]]
+Jeg skrev koden i mikrochip studio, den siger det tager virka 1170 microsekunder.
+![[Pasted image 20261211132828.png|632]]
+
+![[Pasted image 20261211133316.png]]
+Her er det rigtige svar der ikke, det burde være:
+![[Pasted image 20261211133340.png|343]]
+63 ms, men det svar er der ikke haha.
