@@ -46,3 +46,28 @@ Altså hvis knappen er high, som den er når den ikke er trykket ned, så skip n
 LOwkey den enste som giver mening.
 
 
+![[Pasted image 20261211164814.png]]
+
+![[Pasted image 20261211164805.png]]
+som også er 
+![[Pasted image 20261211164828.png]]
+
+![[Pasted image 20261211164845.png]]
+
+![[Pasted image 20261211165201.png]]
+Det står i hex 
+![[Pasted image 20261211165212.png|456]]
+37 er svaret
+
+![[Pasted image 20261211165429.png]]
+Man starter med at initerer DDRB og sætter alle bits registret HIGH, det skal til ellers virker lys dioderne ikke :)
+
+Og så sætter vi bare bitten high i register PORTB, som vi gerne vil have til at lyse, her LED3 
+
+![[Pasted image 20261211165936.png]]
+![[Pasted image 20261211165846.png|445]]
+![[Pasted image 20261211165856.png|483]]
+tja jeg sætter data ind og den giver mig et svar som er rigtigt.
+
+
+
