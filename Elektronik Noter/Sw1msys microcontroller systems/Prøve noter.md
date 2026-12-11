@@ -78,3 +78,21 @@ og siden at denne bit:
 ikke er sat til high,  så starter adc'en automatisk af timer 0 overflow. 
 
 ![[Pasted image 20261211171241.png|535]]
+
+![[Pasted image 20261211171729.png|554]]
+![[Pasted image 20261211171719.png]]
+Registrene ville være røde hvis de blev brugt, og det blev de ikke, de er begge 0 
+
+
+![[Pasted image 20261211172030.png|545]]
+
+![[Pasted image 20261211172003.png|519]]
+Men man kan også se at timer 1 ligger over timer 0, derfor udføres den først. 
+
+![[Pasted image 20261211172319.png|624]]
+Vi vil gerne have at den bliver reset, så siden den lige er blevet sat, så sætter vi high igen på bitten, og den bliver 0, hermed er den nulstillet, derfor skal koden være EIFR= 0b00010000;
+![[Pasted image 20261211172248.png|532]]
+
+![[Pasted image 20261211172605.png|509]]
+jeg kiggede i noget gammelt kode jeg har skrevet, her ser den sådan ud, jeg har bare sammenlignet den med det. 
+![[Pasted image 20261211172459.png]]
