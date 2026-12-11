@@ -5,3 +5,21 @@ i eksmeplet er det en cpu med 6mhz, det må atlså sige at vi skal dividere det 
 ![[Pasted image 20261211131145.png]]
 og det var heldighvis også en af mulighederne :=)
 ![[Pasted image 20261211131119.png|368]]
+______________________
+
+![[Pasted image 20261211131401.png]]
+
+![[Pasted image 20261211131340.png|434]]
+
+![[Pasted image 20261211131904.png]]
+Starter med at skrive 59 i min lommregenger, og den regner det om til binær for mig: 
+![[Pasted image 20261211131925.png|402]]
+så ser jeg at der skal stå 
+11000100 +1, og det er det svar jeg har valgt altså: 11000101
+
+![[Pasted image 20261211132357.png]]
+jeg indsætter i regnearket:
+![[Pasted image 20261211132413.png|557]]
+cirka 10%
+clear at bottom betyder at den sættes til low når den bliver 0. Det vil atlså sige at den kun er high mellem 230 Og 255, altså cirka 10% af tiden.
+
