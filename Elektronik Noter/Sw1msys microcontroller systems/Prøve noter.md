@@ -31,3 +31,7 @@ Jeg skrev koden i mikrochip studio, den siger det tager virka 1170 microsekunder
 Her er det rigtige svar der ikke, det burde være:
 ![[Pasted image 20261211133340.png|343]]
 63 ms, men det svar er der ikke haha.
+
+![[Pasted image 20261211135734.png]]
+![[Pasted image 20261211135746.png|543]]
+JMP funktionen tager 3 clock cycles så de skal trækkes fra :), så 765
