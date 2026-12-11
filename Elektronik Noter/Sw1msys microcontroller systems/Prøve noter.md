@@ -1,3 +1,7 @@
+![[Pasted image 20261211174714.png|596]]
+![[Pasted image 20261211174727.png|582]]
+
+
 ![[Pasted image 20261211130609.png]]
 for at løse sådan en opgave skal man gå ind og finde ud af hvad divison factor vi skal bruge:
 ![[Pasted image 20261211130839.png|325]]
@@ -111,5 +115,6 @@ Lad os kigge på de 3 første muligheder:
     
 4. **Fjerde mulighed:** Her er der hverken `PUSH` eller `POP`, kun `RET`. Det er teknisk set en "gyldig" (dog ubrugelig) subrutine, og stakken vil være fuldstændig i balance.
 
-![[Pasted image 20261211174407.png]]
+![[Pasted image 20261211174658.png]]
+
 ![[Pasted image 20261211174400.png]]
