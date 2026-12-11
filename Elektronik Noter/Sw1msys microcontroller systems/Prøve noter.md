@@ -69,5 +69,12 @@ Og så sætter vi bare bitten high i register PORTB, som vi gerne vil have til a
 ![[Pasted image 20261211165856.png|483]]
 tja jeg sætter data ind og den giver mig et svar som er rigtigt.
 
+![[Pasted image 20261211170729.png|667]]
 
+![[Pasted image 20261211170714.png|480]]
+Den er lidt tricky, vi skal se at det er ADC0 som er den den køre på, vises af register ADCSRB
+og siden at denne bit: 
+![[Pasted image 20261211170851.png|301]]
+ikke er sat til high,  så starter adc'en automatisk af timer 0 overflow. 
 
+![[Pasted image 20261211171241.png|535]]
