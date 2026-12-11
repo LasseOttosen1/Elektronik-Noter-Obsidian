@@ -35,3 +35,14 @@ Her er det rigtige svar der ikke, det burde være:
 ![[Pasted image 20261211135734.png]]
 ![[Pasted image 20261211135746.png|543]]
 JMP funktionen tager 3 clock cycles så de skal trækkes fra :), så 765
+
+![[Pasted image 20261211140254.png|478]]
+Her skal man lige vide hvad SBIS gør, det slår jeg op:
+SBIS
+![[Pasted image 20261211140322.png]]
+Altså hvis knappen er high, som den er når den ikke er trykket ned, så skip næste instruction, det vil sige at den gør noget nå SW1 også kendt som PINA,1 er trykket ned (sat til 0, skipper ikke næste instruction) kør koden under (out portB R21 = 0xFF tænd lortet) og det modstatte ved SW0 (PINA,0)
+
+![[Pasted image 20261211140648.png]]
+LOwkey den enste som giver mening.
+
+
