@@ -96,3 +96,20 @@ Vi vil gerne have at den bliver reset, så siden den lige er blevet sat, så sæ
 ![[Pasted image 20261211172605.png|509]]
 jeg kiggede i noget gammelt kode jeg har skrevet, her ser den sådan ud, jeg har bare sammenlignet den med det. 
 ![[Pasted image 20261211172459.png]]
+
+
+![[Pasted image 20261211173747.png]]
+Her skal man bare vide at i en subrutine må man ikke push noget hvis man ikke også pop, det tilbage ellers ender man et tilfædigt sted i memory, når RET bliver kaldt 
+Lad os kigge på de 3 første muligheder:
+
+1. **Første mulighed:** Gemmer `R18` og `R17`, laver udregningen, og popper dem tilbage i omvendt rækkefølge (`R17` og derefter `R18`). Dette er en **helt korrekt** måde at gøre det på.
+    
+2. **Anden mulighed:** Gemmer `R18`, laver udregningen, og popper `R18` tilbage. Dette er også **helt korrekt** (den ændrer ikke R17, så den behøver ikke gemmes).
+    
+3. **Tredje mulighed (Det rigtige svar):** Her laves der et `PUSH R18`, men der mangles et `POP`!  
+    Når `RET` udføres, vil CPU'en forsøge at hente returadressen fra stakken. Men fordi der mangler et `POP`, ligger den gemte `R18`-værdi stadig øverst på stakken. CPU'en tror fejlagtigt, at det er returadressen, og springer derfor ud til et tilfældigt sted i hukommelsen. Programmet vil derfor **"gå ned" (eksekvere uforudsigeligt)**.
+    
+4. **Fjerde mulighed:** Her er der hverken `PUSH` eller `POP`, kun `RET`. Det er teknisk set en "gyldig" (dog ubrugelig) subrutine, og stakken vil være fuldstændig i balance.
+
+![[Pasted image 20261211174407.png]]
+![[Pasted image 20261211174400.png]]
