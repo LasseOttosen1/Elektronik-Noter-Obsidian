@@ -89,3 +89,50 @@ Man lægger et fast offset til, så intervallet bliver forskudt. Bruges fx i flo
 |Excess-K|1|Floating-point eksponenter, ADC-offsets|
 
 **Konklusion:** I praksis (inkl. AVR-chips som ATmega) bruges **toers komplement** næsten altid, fordi det giver entydig nul, og addition/subtraktion kan køre i samme hardware.
+
+## 2. 10's complement (BCD-komplement)
+
+Svarer til 2-komplement, men i BCD:
+
+**For n cifre:** negativ værdi = 10n−∣x∣10n−∣x∣
+
+**Eksempel: −19 med 2 BCD-cifre (n=2):**  
+102−19=100−19=81102−19=100−19=81  
+→ BCD: `1000 0001` (81)
+
+**Eksempel: −19 med 4 BCD-cifre (n=4):**  
+104−19=10000−19=9981104−19=10000−19=9981  
+→ BCD: `1001 1001 1000 0001` (9981)
+
+## 3. 9's complement
+
+Negativ værdi = 10n−1−∣x∣10n−1−∣x∣ (hvert ciffer trækkes fra 9)
+
+**Eksempel: −19 med 2 cifre:**  
+99−19=8099−19=80  
+→ BCD: `1000 0000` (80)
+
+## Sammenligning med eksamen-spørgsmålet
+
+I eksamen (spørgsmål 9) var **−19 gemt som `0b10010011`** og svaret var **signed magnitude**:
+
+- Bit 7 = `1` → negativt fortegn
+    
+- Bits 6–0 = `0010011` = 19
+    
+- → **−19 i signed magnitude** ✓
+    
+
+Det er altså **fortegnsbit + binær magnitude** (ikke BCD), men princippet "fortegnsbit + størrelse" er det samme som signed BCD.
+
+## Kort opsummeret
+
+|Format|−19 (8-bit)|−19 (BCD)|
+|---|---|---|
+|**Signed magnitude**|`1001 0011`|fortegnsbit + `0001 1001`|
+|**2-komplement**|`1110 1101`|–|
+|**1-komplement**|`1110 1100`|–|
+|**10's complement BCD**|–|`1000 0001` (2 cifre)|
+|**9's complement BCD**|–|`1000 0000` (2 cifre)|
+
+**Vigtigt:** BCD bruges sjældent til negative tal i praksis – man bruger typisk et **separat fortegnsbit/byte** eller **10's complement**, hvis det skal være i samme BCD-format.
