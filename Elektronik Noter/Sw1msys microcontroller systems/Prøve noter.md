@@ -119,7 +119,10 @@ Lad os kigge på de 3 første muligheder:
 
 ![[Pasted image 20261211174400.png]]
 
-![[Pasted image 20261214170302.png]]
+![[Pasted image 20261214173112.png]]
 
-det er det samme som står her faktisk jeg skriver bare ikke "=,=0" (obsidian kan ikke lide dobbelt =)
+det er det samme som står her faktisk jeg skriver bare ikke "!=0" (obsidian kan ikke lide dobbelt =)
 ![[Pasted image 20261214170315.png|493]]
+
+
+![[Pasted image 20261214173247.png]]
