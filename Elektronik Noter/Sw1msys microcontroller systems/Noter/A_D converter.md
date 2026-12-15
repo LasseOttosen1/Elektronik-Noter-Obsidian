@@ -25,4 +25,4 @@ $\frac{128}{16.000.000}*13 = 104 \micro s$
 ![[Pasted image 20261124085949.png|526]]
 
 ![[Pasted image 20261124091559.png|528]]
-
+![[Pasted image 20261215160005.png]]
