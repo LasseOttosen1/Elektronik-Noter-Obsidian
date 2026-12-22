@@ -1,4 +1,4 @@
-	Mega 2560 har en 3 bit ADC. EN ADC laver fx: spænding over en tid (sin bølge fx) om til 1 og 0. 
+Mega 2560 har en 3 bit ADC. EN ADC laver fx: spænding over en tid (sin bølge fx) om til 1 og 0. 
 ![[Pasted image 20261124082621.png]]
 Måleopløsning = $V_{res}$
 ![[Pasted image 20261124084833.png]]
@@ -25,4 +25,4 @@ $\frac{128}{16.000.000}*13 = 104 \micro s$
 ![[Pasted image 20261124085949.png|526]]
 
 ![[Pasted image 20261124091559.png|528]]
-![[Pasted image 20261215160005.png]]
+

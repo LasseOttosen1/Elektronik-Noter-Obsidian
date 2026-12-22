@@ -43,9 +43,6 @@ Vælge Prescaler for timers i CTC
 ![[Pasted image 20261027083139.png|483]]
 ![[Pasted image 20261027083150.png|478]]
 ![[Pasted image 20261027083202.png|566]]
-![[Pasted image 20261215154358.png]]
-![[Pasted image 20261215154347.png]]
-![[Pasted image 20261215154335.png]]
 
 #### PWM MODE
 
