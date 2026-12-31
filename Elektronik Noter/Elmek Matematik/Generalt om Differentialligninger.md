@@ -190,3 +190,5 @@ nu har vi 2 løsninger, nu kan vi solver efter A og B
 SÅ den specifik løsn:
 $y_s(x)=-\frac {1}{2}e^{2x}+\frac {3}{5}e^{3x}-\frac {21}{10}e^{-2x}$
 fordi ![[Pasted image 20261123083057.png|285]] booom
+
+LØSNINGSPROTOKOL 
