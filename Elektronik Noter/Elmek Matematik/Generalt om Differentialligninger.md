@@ -36,6 +36,10 @@ Homogen differentialligning:
 #### For homogen ligning:
 
 #### Fuldstændig homogen løsning
+eksempel på  a b og c her 
+![[Pasted image 20261231123018.png|287]]
+1/4a + 1b 0c
+
 Karakterligningen: $ak^2 + bk + c = 0$, med rødderne $k = \dfrac{-b \pm \sqrt{b^2 - 4ac}}{2a}$ 
 diskriminanten $D = b^2 - 4ac$.
 Fordi en 2 ordens homogen differentialligning  vil altid vil have karakter ligningen som løsning. 
